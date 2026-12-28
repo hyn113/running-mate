@@ -144,7 +144,6 @@ body:has(#gate:not([hidden])) :is(#toc,#tocb){display:none!important}
 main{container-type:inline-size}.cols{grid-template-columns:minmax(0,1fr) clamp(220px,36%,300px)}
 @container(max-width:499px){.cols{grid-template-columns:minmax(0,1fr)}.cols>aside{display:none}}
 @container(max-width:619px){.half,.two{grid-template-columns:minmax(0,1fr)}.two .li:nth-child(2){border-top:1px solid var(--line)}}
-.studyp{max-width:640px}.studyp .seg{margin-bottom:12px;background:light-dark(#e9e9ed,#232327)}.studyp .seg button{min-height:38px;border-radius:11px}
 /* 모바일: 왼쪽에서 나오는 메뉴 */
 #dim{position:fixed;inset:0;z-index:6;background:#1f1e2466;animation:fade .2s}
 @media(min-width:761px){#dim{display:none}}
@@ -186,3 +185,6 @@ dialog .chip.cc[aria-pressed=true]{background:light-dark(#dcdce1,#45454c);border
 /* 이름 다음에 화살표 */
 .dnav h1,.vbar .dnav h1{order:-1;min-width:0;padding:0 6px 0 0;text-align:left}.vbar .dnav{margin-left:0}
 @media(min-width:761px){.dnav .ib{width:36px}}
+
+/* 목록과 달력 전환: 아이콘 색만으로 구분 */
+.vic{display:flex;margin:0 -10px 0 auto}.vic button{width:44px;height:44px;display:grid;place-items:center;color:light-dark(#a2a2ac,#73737d)}.vic button:hover{color:var(--sub)}.vic button[aria-pressed=true]{color:var(--ink)}
