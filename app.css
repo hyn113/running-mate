@@ -178,3 +178,11 @@ main{container-type:inline-size}.cols{grid-template-columns:minmax(0,1fr) clamp(
 dialog .chip.cc[aria-pressed=true]{background:light-dark(#dcdce1,#45454c);border-color:transparent;color:var(--ink);font-weight:600}
 .wb:not(.md):not(.xs) span{-webkit-line-clamp:11}
 .blk.sm .tick{max-height:none}
+
+/* 하루·주간·캘린더: 글씨 색만으로 구분 */
+.seg.vs{background:none;padding:0;gap:0;width:auto;display:flex}.seg.vs button{flex:none;padding:0 10px;min-height:44px;color:var(--lav);font-weight:500}.seg.vs button:hover{color:var(--sub)}.seg.vs button[aria-pressed=true]{background:none;box-shadow:none;color:var(--ink);font-weight:600}.seg.vs button:last-child{padding-right:2px}
+@media(min-width:761px){.seg.vs button{font-size:15px;padding:0 12px}}
+.seg.vs button{color:light-dark(#82828c,#8a8a94)}.tag::before{flex:none}
+/* 이름 다음에 화살표 */
+.dnav h1,.vbar .dnav h1{order:-1;min-width:0;padding:0 6px 0 0;text-align:left}.vbar .dnav{margin-left:0}
+@media(min-width:761px){.dnav .ib{width:36px}}
