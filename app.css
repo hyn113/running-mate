@@ -211,3 +211,12 @@ html,body{overscroll-behavior-x:none}#s-time,.wm .week,.wm>:last-child,.wg,.mcal
 /* 보기 아이콘은 어느 보기에서나 같은 자리 */
 .jbody{position:relative;margin-top:10px}.jbody>.vic{position:absolute;top:0;right:0;margin:0 -10px 0 0;z-index:1}.jbody .jnav{height:44px;margin:0 0 10px;padding-right:136px}.jls>.jl>div>.sec:first-child{margin-top:0;padding-top:0}.jls>.jl>div>.sec:first-child .jh{height:44px;min-height:44px;margin:0 0 10px;padding:0;align-items:center}.jls>.empty{margin-top:54px}
 .vbar .vic{flex:none}@media(max-width:480px){.vic button{width:38px}.jbody .jnav{padding-right:112px}}
+
+/* 쉬는 날: 상자 없이 가운데 글씨만 */
+.empty.rest{display:grid;place-items:center;min-height:min(46dvh,360px);padding:24px 16px}
+/* 주간 모바일: 요일 줄 아래 빈 공간까지 하루 넘기기 영역 */
+@media(max-width:599px){.wm>:last-child{min-height:calc(100dvh - 300px)}}
+/* 목차 플로팅 버튼: 스크롤 중에도 화면 아래에 고정 */
+#tocb{translate:none;transform:translateX(-50%) translateZ(0);transition:none;will-change:transform}
+@media(max-width:760px){#toc{translate:none;transform:translateX(-50%) translateZ(0);will-change:transform}}
+#s-time,.wm,.wg,.mcal,.jwk,.card.cal,.dnav{touch-action:pan-y pinch-zoom}
