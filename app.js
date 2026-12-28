@@ -227,7 +227,7 @@ addEventListener('hashchange',()=>{draw();scrollTo(0,0);rest=0;caught=null});
 // cloud.js가 로그인한 뒤 일정(D)과 기록(R)을 넘겨준다
 const take=(D,R)=>{P=D.plan;J=D.jobs;F=D.portfolio;Q=D.study;S={...R};const n=P.links?.notion;$('npl').hidden=!n;if(n)$('npl').href=n};
 window.MATE_ON=(D,R)=>{take(D,R);draw()};
-window.MATE_START=(D,R)=>{take(D,R);db=window.MATE;ready=true;paintMode();$('fold').innerHTML=icon('side');foldA();matchMedia('(prefers-color-scheme:dark)').addEventListener('change',paintMode);$('tocb').innerHTML=icon('toc')+'<span class="mob">목차</span>';$('out').innerHTML='<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h5v16h-5M4 12h11M11 8l4 4-4 4"/></svg>';$('out').onclick=()=>window.MATE.out();draw();
+window.MATE_START=(D,R)=>{take(D,R);db=window.MATE;ready=true;paintMode();$('fold').innerHTML=icon('side');foldA();matchMedia('(prefers-color-scheme:dark)').addEventListener('change',paintMode);$('tocb').innerHTML=icon('toc')+'<span class="mob">목차</span>';$('out').innerHTML='<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h5v16h-5M4 12h11M11 8l4 4-4 4"/></svg>';$('out').onclick=()=>toast('로그아웃할까요?',()=>window.MATE.out(),'로그아웃');draw();
  let last=now(),lm=-1;setInterval(()=>{const m=new Date().getMinutes();if(m!==lm){lm=m;if(now()!==last){if(day===last)day=now();last=now()}if(tab()==='today'&&!$('sheet').open)draw()}},1000)};
 }
 if('serviceWorker'in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
