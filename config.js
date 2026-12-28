@@ -1,0 +1,1 @@
+window.MATE_CONFIG={};
