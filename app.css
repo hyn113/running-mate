@@ -142,7 +142,7 @@ body:has(#gate:not([hidden])) :is(#toc,#tocb){display:none!important}
 .blk.done{background:color-mix(in srgb,var(--c) 5%,var(--bg));border-top-color:color-mix(in srgb,var(--c) 32%,var(--bg))}.blk.done .bt :is(.nm,.tm,.lk){color:var(--lav)}.blk.done input:checked{background:var(--lav);border-color:var(--lav)}
 /* 두 칸: 화면이 아니라 내용 너비로 정한다. 좁으면 자료는 메뉴의 공부 자료에서 본다 */
 main{container-type:inline-size}.cols{grid-template-columns:minmax(0,1fr) clamp(220px,36%,300px)}
-@container(max-width:559px){.cols{grid-template-columns:minmax(0,1fr)}.cols>aside{display:none}}
+@container(max-width:499px){.cols{grid-template-columns:minmax(0,1fr)}.cols>aside{display:none}}
 @container(max-width:619px){.half,.two{grid-template-columns:minmax(0,1fr)}.two .li:nth-child(2){border-top:1px solid var(--line)}}
 .studyp{max-width:640px}.studyp .seg{margin-bottom:12px;background:light-dark(#e9e9ed,#232327)}.studyp .seg button{min-height:38px;border-radius:11px}
 /* 모바일: 왼쪽에서 나오는 메뉴 */
@@ -177,3 +177,4 @@ main{container-type:inline-size}.cols{grid-template-columns:minmax(0,1fr) clamp(
 
 dialog .chip.cc[aria-pressed=true]{background:light-dark(#dcdce1,#45454c);border-color:transparent;color:var(--ink);font-weight:600}
 .wb:not(.md):not(.xs) span{-webkit-line-clamp:11}
+.blk.sm .tick{max-height:none}
