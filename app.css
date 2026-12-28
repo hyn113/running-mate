@@ -138,3 +138,4 @@ dialog{margin:auto 0 0;width:100%;max-width:none;border-radius:20px 20px 0 0;bor
 #gf{margin-top:28px;display:grid;gap:12px}#gf label{display:grid;gap:6px;font-size:13px}#gf input{padding:12px;border:1px solid #8886;border-radius:10px;background:transparent;color:inherit;font:inherit;font-size:16px}
 :root[data-mode=dark] .gbtn:not(.sub){background:#fff;color:#111}@media(prefers-color-scheme:dark){:root:not([data-mode=light]) .gbtn:not(.sub){background:#fff;color:#111}}
 body:has(#gate:not([hidden])) :is(#toc,#tocb){display:none!important}
+#dump{white-space:pre-wrap;word-break:break-all;font-size:12px}
